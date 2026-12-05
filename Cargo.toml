@@ -1,6 +1,6 @@
 [package]
 name = "claude-tank"
-version = "1.6.3"
+version = "1.6.4"
 description = "Claude Tank — Your Claude plan usage monitor for Windows"
 authors = ["Quatrex"]
 edition = "2021"
